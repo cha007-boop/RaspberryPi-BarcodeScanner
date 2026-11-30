@@ -11,9 +11,9 @@ class SenseHatController:
         self.update_display()
 
     def update_display(self):
-        if self.mode == "+":
+        if self.mode == "Add":
             self.sense.show_letter(
-                "A",
+                "+",
                 text_colour=[0, 255, 0],
                 back_colour=[0, 0, 0]
             )
