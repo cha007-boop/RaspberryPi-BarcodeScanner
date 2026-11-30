@@ -27,5 +27,17 @@ class ApiClient:
             return response
 
         except requests.RequestException as error:
-            print(f"Failed to send scan: {error}")
+            print(
+                f"Failed to send scan for barcode {barcode} "
+                f"in mode {mode} ({type(error).__name__}): {error}"
+            )
+
+            if error.response is not None:
+                print(
+                    f"Server response: HTTP {error.response.status_code} "
+                    f"{error.response.reason}"
+                )
+                if error.response.text:
+                    print(f"Response body: {error.response.text}")
+
             return None
