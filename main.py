@@ -9,7 +9,7 @@ from components import (
 )
 
 # Configuration
-API_ENDPOINT = "https://smartkitchenapi20261123093015-g3hmc6hgasf9esh2.italynorth-01.azurewebsites.net/api/groceries/scan/"
+API_ENDPOINT = "http://localhost:5231/api/groceries/scan"
 
 
 def main():
