@@ -10,8 +10,9 @@ from components import (
 )
 
 # Configuration
-API_ENDPOINT = "https://smartkitchenapi20261123093015-g3hmc6hgasf9esh2.italynorth-01.azurewebsites.net/api/groceries/scan/"
-API_AUTHENDPOINT = "https://smartkitchenapi20261123093015-g3hmc6hgasf9esh2.italynorth-01.azurewebsites.net/api/auth/"
+BASE_APIURL = "https://smartkitchenapi20261123093015-g3hmc6hgasf9esh2.italynorth-01.azurewebsites.net/api/"
+API_ENDPOINT = BASE_APIURL + "groceries/scan/"
+API_AUTHENDPOINT = BASE_APIURL + "auth/"
 
 def main():
     username = input("Username: ")

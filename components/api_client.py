@@ -12,7 +12,7 @@ class ApiClient:
     def authenticate(self, username, password):
         try:
             response = requests.post(
-                self.auth_endpoint_url,
+                self.auth_endpoint_url + "login/",
                 json={
                     "username": username,
                     "password": password
