@@ -25,6 +25,11 @@ class BarcodeReader:
         if not devices:
             raise RuntimeError("No input devices found under /dev/input.")
 
+        for path, name in devices:
+            if "scanner" in name.lower():
+                print(f"Barcode scanner selected: {path} - {name}")
+                return path
+
         print("Available input devices:")
         for number, (path, name) in enumerate(devices, start=1):
             print(f"{number}. {path} - {name}")
