@@ -17,7 +17,7 @@ class ApiClient:
                     "username": username,
                     "password": password
                 },
-                timeout=5
+                timeout=30
             )
             response.raise_for_status()
             auth_response = response.json()
